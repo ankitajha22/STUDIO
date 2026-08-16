@@ -1,0 +1,6 @@
+{
+  "name": "Lumière - Luxury Fashion & Editorial",
+  "description": "An ultra-minimalist luxury fashion boutique and editorial app with curated collections, lookbooks, wishlist, and bag management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
